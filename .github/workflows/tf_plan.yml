@@ -81,7 +81,7 @@ jobs:
           aws-region: ${{ env.AWS_REGION }}
 
       - name: Terraform plan
-        uses: cds-snc/terraform-plan@e08baaf605af7604ca7a138b6115be6dbd2882e8
+        uses: cds-snc/terraform-plan@53eeff03689c2f21ffed8069d3a83efa1eb2552d
         with:
           comment-delete: true
           comment-title: "Production: ${{ matrix.module }}"
